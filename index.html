@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SakhiRide — Safe Scooty Rides by Women, for Women</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/json" id="sample-content">["Fare amounts per ride (PKR)","Head office address and phone numbers","Captain names, scooty numbers and ratings","Customer testimonials","Verification process details and review turnaround","City coverage areas","FAQ answers","Ride history"]</script>
+<script src="assets/js/app.js"></script>
+</head>
+<body>
+<header>
+<div class="wrap hbar">
+<a class="logo" href="#/" aria-label="SakhiRide home"><svg class="ico" viewBox="0 0 24 24" style="stroke:var(--rose);width:30px;height:30px"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6l-3-8h-3M15 9h3l1 5"/></svg>SakhiRide</a>
+<button class="menu-btn" id="menuBtn" data-act="menu" aria-label="Open menu" aria-expanded="false"><svg class="ico" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<nav aria-label="Main"><ul id="navlist"></ul></nav>
+</div>
+</header>
+<main>
+
+<section data-screen="/" data-title="Safe Scooty Rides by Women, for Women">
+<div class="hero"><div class="wrap hero-grid">
+<div>
+<span class="pill rose">Hyderabad · Lahore · Karachi</span>
+<h1 style="margin-top:14px">Safe Scooty Rides by Women, for Women.</h1>
+<p class="lead">Verified women riders and verified women captains across Hyderabad, Lahore and Karachi. Every ride, every time.</p>
+<p><a class="btn" href="#/book">Book a Ride</a> <a class="btn sec" href="#/safety">How we verify</a></p>
+<div class="badge-row"><span class="pill">✓ Women-only</span><span class="pill">✓ CNIC + selfie verified</span><span class="pill">✓ Fare shown upfront</span></div>
+</div>
+<img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=70" alt="A woman riding a scooty through a city street" width="1000" height="750">
+</div></div>
+<div class="pad"><div class="wrap">
+<h2>Our women-only promise</h2>
+<p style="color:var(--mut);max-width:680px;margin-bottom:24px">Every rider and every captain is verified as a woman before taking a single ride. There is no male rider path on SakhiRide — ever.</p>
+<div class="grid g3">
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Verified every time</h3><p>CNIC and live selfie checks by our verification team before the first ride.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></div><h3>Women captains only</h3><p>Your captain is a verified woman riding her own registered scooty.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg></div><h3>One-tap emergency</h3><p>Alert our safety team and your emergency contact straight from the live ride screen.</p></div>
+</div></div></div>
+<div class="pad" style="background:#fff;padding-top:48px;padding-bottom:48px"><div class="wrap">
+<h2>How it works</h2>
+<div class="grid g4" style="margin-top:20px">
+<div><div class="step-n">1</div><h3>Sign up &amp; verify</h3><p style="color:var(--mut)">Create your account and submit ID + selfie.</p></div>
+<div><div class="step-n">2</div><h3>Request a ride</h3><p style="color:var(--mut)">Enter pickup and drop-off, see your fare.</p></div>
+<div><div class="step-n">3</div><h3>Meet your captain</h3><p style="color:var(--mut)">Matched with a verified woman captain nearby.</p></div>
+<div><div class="step-n">4</div><h3>Ride &amp; rate</h3><p style="color:var(--mut)">Arrive safely and rate your ride.</p></div>
+</div></div></div>
+<div class="pad"><div class="wrap">
+<h2>Launching together in three cities</h2>
+<div class="grid g3" style="margin-top:20px">
+<div class="card img"><img loading="lazy" src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=70" alt="Street scene in Hyderabad, Sindh"><div class="body"><h3>Hyderabad</h3><p>Latifabad, Qasimabad, Autobahn Road and the university belt.</p><p style="margin-top:12px"><button class="btn sm" data-city="Hyderabad">Book in Hyderabad</button></p></div></div>
+<div class="card img"><img loading="lazy" src="https://images.unsplash.com/photo-1567604130959-7ea7ab5e4e4c?auto=format&fit=crop&w=800&q=70" alt="Badshahi Mosque in Lahore"><div class="body"><h3>Lahore</h3><p>Gulberg, DHA, Johar Town, Model Town and campus corridors.</p><p style="margin-top:12px"><button class="btn sm" data-city="Lahore">Book in Lahore</button></p></div></div>
+<div class="card img"><img loading="lazy" src="https://images.unsplash.com/photo-1577086664693-894d8405334a?auto=format&fit=crop&w=800&q=70" alt="Karachi city skyline and traffic"><div class="body"><h3>Karachi</h3><p>Clifton, Gulshan-e-Iqbal, PECHS, Saddar and university roads.</p><p style="margin-top:12px"><button class="btn sm" data-city="Karachi">Book in Karachi</button></p></div></div>
+</div></div></div>
+<div class="wrap"><div class="band"><div><h2>Simple per-ride fares</h2><p>You see the fare before you confirm. No passes, no surprises — you pay per ride.</p></div><div><a class="btn" href="#/pricing">See Fares</a></div></div></div>
+<div class="pad"><div class="wrap twocol">
+<img loading="lazy" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=70" alt="Confident working woman smiling outdoors">
+<div><h2>Earn on your own scooty</h2><p style="color:var(--mut);margin:8px 0 18px">Ride women who trust you. Become a SakhiRide captain, set your own hours and earn per ride.</p><a class="btn" href="#/captains">Become a Captain</a></div>
+</div></div>
+<div class="pad" style="background:#fff"><div class="wrap">
+<h2>What riders say</h2>
+<div class="grid g3" style="margin-top:20px">
+<div class="card"><p>“I finally commute to campus without worrying. Knowing my captain is verified makes all the difference.”</p><p><strong>— Mahnoor A., student, Karachi</strong></p></div>
+<div class="card"><p>“Fare was shown before I confirmed. No bargaining, no stress on my way to the office.”</p><p><strong>— Rabia F., banker, Lahore</strong></p></div>
+<div class="card"><p>“My family feels calmer because I can share my trip. The emergency button is right there.”</p><p><strong>— Sumaira K., teacher, Hyderabad</strong></p></div>
+</div></div></div>
+</section>
+
+<section data-screen="/how-it-works" data-title="How It Works">
+<div class="pagehead"><div class="wrap"><h1>How SakhiRide works</h1><p>Request, match with a verified captain, ride and rate — in four clear steps.</p></div></div>
+<div class="pad"><div class="wrap">
+<div class="tabs"><button class="on" data-p="hw-r">For riders</button><button data-p="hw-c">For captains</button></div>
+<div class="panel on" id="hw-r"><div class="grid g2">
+<ol class="timeline">
+<li><h3>1. Sign up and verify</h3><p>Create your account, upload your CNIC and take a live selfie. Our team reviews it, usually within 48 hours.</p></li>
+<li><h3>2. Request a scooty ride</h3><p>Choose your city, enter pickup and drop-off and see your per-ride fare before confirming.</p></li>
+<li><h3>3. Meet your verified captain</h3><p>See her name, photo, scooty number and rating. Share your trip with family.</p></li>
+<li><h3>4. Ride and rate</h3><p>Pay your fare at the end and rate the ride. Report any concern in one tap.</p></li>
+</ol>
+<img class="card" style="padding:0;border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%" loading="lazy" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=70" alt="Smiling young woman holding her phone">
+</div><p style="margin-top:24px"><a class="btn" href="#/signup">Verify Your Account</a></p></div>
+<div class="panel" id="hw-c"><div class="grid g2">
+<ol class="timeline">
+<li><h3>1. Apply as a captain</h3><p>Submit your CNIC, licence, scooty registration number and a selfie.</p></li>
+<li><h3>2. Get verified</h3><p>Our team checks your documents and vehicle, and confirms you are a woman captain.</p></li>
+<li><h3>3. Go online</h3><p>Switch availability on when you want to ride and accept nearby requests from verified women.</p></li>
+<li><h3>4. Earn per ride</h3><p>Earn the fixed per-ride fare, rated by every rider you carry.</p></li>
+</ol>
+<img style="border-radius:20px;aspect-ratio:4/3;object-fit:cover;width:100%" loading="lazy" src="https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=900&q=70" alt="Scooter parked on a city street">
+</div><p style="margin-top:24px"><a class="btn" href="#/captains">Become a Captain</a></p></div>
+</div></div>
+</section>
+
+<section data-screen="/book" data-title="Book a Ride">
+<div class="pagehead"><div class="wrap"><h1>Book a ride</h1><p>Tell us where you're going. Your fare is shown before you confirm.</p></div></div>
+<div class="pad"><div class="wrap"><div class="grid g2" style="align-items:start">
+<div class="card"><div id="bookWarn" class="banner"></div>
+<form id="fBook" novalidate>
+<div class="f"><label for="bk-city">City</label><select id="bk-city" name="city"><option>Hyderabad</option><option>Lahore</option><option>Karachi</option></select></div>
+<div class="f"><label for="bk-from">Pickup location</label><input id="bk-from" name="from" required placeholder="e.g. Latifabad Unit 7"></div>
+<div class="f"><label for="bk-to">Drop-off location</label><input id="bk-to" name="to" required placeholder="e.g. Hyderabad Chowk"></div>
+<div class="fare-box" aria-live="polite"><div><span style="font-size:.85rem;color:var(--mut)">Your fare</span><br><strong id="fareAmt">PKR —</strong></div><span id="fareNote" style="font-size:.85rem;color:var(--mut);max-width:210px;text-align:right">Enter pickup and drop-off to see your fare.</span></div>
+<button class="btn block" type="submit">Confirm ride request</button>
+<p class="hint" style="margin-top:10px">Women-only service. Fares shown are sample amounts.</p>
+</form></div>
+<div class="card"><h3>What happens next</h3><ul class="checklist" style="margin-top:10px"><li>We match you with the nearest verified woman captain.</li><li>You see her name, scooty number and rating.</li><li>Track your ride and share it with family.</li><li>Pay per ride — no passes or subscriptions.</li></ul>
+<img style="margin-top:18px;border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%" loading="lazy" src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="Busy city street at dusk"></div>
+</div></div></div>
+</section>
+
+<section data-screen="/pricing" data-title="Per-Ride Pricing">
+<div class="pagehead"><div class="wrap"><h1>Per-ride pricing</h1><p>Simple per-ride fares. You see the fare before you confirm.</p></div></div>
+<div class="pad"><div class="wrap">
+<div class="banner"><span>Fare amounts below are sample figures for illustration. Final launch fares will be published here once confirmed.</span></div>
+<div class="grid g3">
+<div class="card"><h3>Hyderabad</h3><p style="font-size:1.6rem;font-family:'Plus Jakarta Sans';color:var(--rose-d);font-weight:700">from PKR 180</p><p>Base PKR 120 + PKR 35 per km</p></div>
+<div class="card"><h3>Lahore</h3><p style="font-size:1.6rem;font-family:'Plus Jakarta Sans';color:var(--rose-d);font-weight:700">from PKR 220</p><p>Base PKR 150 + PKR 40 per km</p></div>
+<div class="card"><h3>Karachi</h3><p style="font-size:1.6rem;font-family:'Plus Jakarta Sans';color:var(--rose-d);font-weight:700">from PKR 240</p><p>Base PKR 160 + PKR 45 per km</p></div>
+</div>
+<h2 style="margin-top:44px">How your fare is set</h2>
+<div class="grid g3" style="margin-top:14px">
+<div class="card"><h3>Fixed before you ride</h3><p>The fare is calculated from city rates and trip distance and shown before you confirm.</p></div>
+<div class="card"><h3>One ride, one fare</h3><p>Every booking is paid per ride. SakhiRide does not sell passes, student plans or hourly hire.</p></div>
+<div class="card"><h3>Pay the captain</h3><p>Pay your captain the shown fare at the end of the ride.</p></div>
+</div>
+<div class="tw" style="margin-top:30px"><table><thead><tr><th>City</th><th>Base fare</th><th>Per km</th><th>Minimum ride</th></tr></thead><tbody>
+<tr><td>Hyderabad</td><td>PKR 120</td><td>PKR 35</td><td>PKR 180</td></tr>
+<tr><td>Lahore</td><td>PKR 150</td><td>PKR 40</td><td>PKR 220</td></tr>
+<tr><td>Karachi</td><td>PKR 160</td><td>PKR 45</td><td>PKR 240</td></tr></tbody></table></div>
+<p style="margin-top:24px"><a class="btn" href="#/book">Book a Ride</a></p>
+</div></div>
+</section>
+
+<section data-screen="/safety" data-title="Safety & Verification">
+<div class="pagehead"><div class="wrap"><h1>Safety &amp; verification</h1><p>Every rider and every captain is verified as a woman before taking a single ride.</p></div></div>
+<div class="pad"><div class="wrap"><div class="twocol">
+<div><h2>Our verification process</h2>
+<ol class="timeline" style="margin-top:18px">
+<li><h3>Submit your CNIC</h3><p>Upload the front and back of your national identity card.</p></li>
+<li><h3>Live selfie check</h3><p>A real-time selfie is compared with your ID photo.</p></li>
+<li><h3>Manual review</h3><p>A trained member of our verification team reviews every submission.</p></li>
+<li><h3>Captain extras</h3><p>Captains also provide a valid licence and scooty registration number.</p></li>
+<li><h3>Re-verification on report</h3><p>Any safety report can trigger an immediate re-check or suspension.</p></li>
+</ol></div>
+<img loading="lazy" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=70" alt="Two women chatting confidently outdoors">
+</div>
+<h2 style="margin-top:50px">Safety features</h2>
+<div class="grid g3" style="margin-top:16px">
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 8v5M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Emergency button</h3><p>Alerts our safety team and your emergency contact in one tap.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M4 12v7h16v-7M12 3v12M8 7l4-4 4 4"/></svg></div><h3>Share your trip</h3><p>Send a live ride link to family or friends.</p></div>
+<div class="card"><div class="icon"><svg viewBox="0 0 24 24"><path d="M12 17l-5 3 1.5-5.5L4 10.5l5.7-.3L12 5l2.3 5.2 5.7.3-4.5 4 1.5 5.5z"/></svg></div><h3>Two-way ratings</h3><p>Riders and captains rate each other after every ride.</p></div>
+</div>
+<div class="card" style="margin-top:44px;max-width:720px"><h2>Report a concern</h2><p style="margin-bottom:16px">Our safety team aims to respond within 1 hour.</p>
+<form id="fReport" novalidate>
+<div class="f"><label for="rp-cat">Category</label><select id="rp-cat" name="cat" required><option value="">Choose…</option><option>Behaviour during ride</option><option>Route or driving concern</option><option>Identity mismatch</option><option>Other</option></select></div>
+<div class="f"><label for="rp-id">Ride ID (optional)</label><input id="rp-id" name="rid" placeholder="e.g. SR-20418"></div>
+<div class="f"><label for="rp-d">What happened?</label><textarea id="rp-d" name="d" required></textarea></div>
+<button class="btn" type="submit">Report a Concern</button></form></div>
+</div></div>
+</section>
+
+<section data-screen="/cities" data-title="Cities">
+<div class="pagehead"><div class="wrap"><h1>Our launch cities</h1><p>Hyderabad, Lahore and Karachi go live together.</p></div></div>
+<div class="pad"><div class="wrap">
+<div class="grid g3">
+<div class="card img"><img loading="lazy" src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=800&q=70" alt="Hyderabad city street"><div class="body"><h3>Hyderabad, Sindh</h3><p>Coverage: Latifabad, Qasimabad, Autobahn Road, Hirabad, Sindh University corridor (sample).</p><p style="margin-top:12px"><button class="btn sm" data-city="Hyderabad">Book here</button></p></div></div>
+<div class="card img"><img loading="lazy" src="https://images.unsplash.com/photo-1567604130959-7ea7ab5e4e4c?auto=format&fit=crop&w=800&q=70" alt="Lahore Badshahi Mosque"><div class="body"><h3>Lahore, Punjab</h3><p>Coverage: Gulberg, DHA, Johar Town, Model Town, Mall Road, university campuses (sample).</p><p style="margin-top:12px"><button class="btn sm" data-city="Lahore">Book here</button></p></div></div>
+<div class="card img"><img loading="lazy" src="https://images.unsplash.com/photo-1577086664693-894d8405334a?auto=format&fit=crop&w=800&q=70" alt="Karachi skyline"><div class="body"><h3>Karachi, Sindh</h3><p>Coverage: Clifton, DHA, Gulshan-e-Iqbal, PECHS, North Nazimabad, Saddar (sample).</p><p style="margin-top:12px"><button class="btn sm" data-city="Karachi">Book here</button></p></div></div>
+</div>
+<div class="tw" style="margin-top:32px"><table><thead><tr><th>City</th><th>Province</th><th>Launch</th><th>Captain onboarding</th></tr></thead><tbody>
+<tr><td>Hyderabad</td><td>Sindh</td><td>Launch day (all three cities)</td><td>Open now</td></tr>
+<tr><td>Lahore</td><td>Punjab</td><td>Launch day (all three cities)</td><td>Open now</td></tr>
+<tr><td>Karachi</td><td>Sindh</td><td>Launch day (all three cities)</td><td>Open now</td></tr></tbody></table></div>
+</div></div>
+</section>
+
+<section data-screen="/captains" data-title="Become a Captain">
+<div class="pagehead"><div class="wrap"><h1>Become a SakhiRide captain</h1><p>Earn on your own scooty, riding women who trust you.</p></div></div>
+<div class="pad"><div class="wrap"><div class="grid g2" style="align-items:start">
+<div>
+<div class="card"><h2>Eligibility</h2><ul class="checklist" style="margin-top:8px"><li>You are a woman aged 21 or older.</li><li>Valid CNIC and motorcycle/scooter licence.</li><li>Own a registered scooty in good condition.</li><li>Live in Hyderabad, Lahore or Karachi.</li><li>Pass our verification review.</li></ul></div>
+<div class="card" style="margin-top:20px"><h2>Verification steps</h2><ol class="timeline" style="margin-top:14px"><li><h3>Apply</h3><p>Fill in the form.</p></li><li><h3>Documents</h3><p>CNIC, licence, registration number, selfie.</p></li><li><h3>Review</h3><p>Our team confirms identity and vehicle.</p></li><li><h3>Go online</h3><p>Start accepting rides from verified women.</p></li></ol></div>
+<img style="margin-top:20px;border-radius:20px;aspect-ratio:16/10;object-fit:cover;width:100%" loading="lazy" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=70" alt="Confident working woman">
+</div>
+<div class="card"><h2>Captain application</h2>
+<form id="fCaptain" novalidate style="margin-top:14px">
+<div class="f"><label for="cp-n">Full name</label><input id="cp-n" name="n" required autocomplete="name"></div>
+<div class="row2"><div class="f"><label for="cp-p">Mobile number</label><input id="cp-p" name="p" type="tel" required placeholder="03XX XXXXXXX"></div>
+<div class="f"><label for="cp-c">City</label><select id="cp-c" name="c" required><option value="">Choose…</option><option>Hyderabad</option><option>Lahore</option><option>Karachi</option></select></div></div>
+<div class="f"><label for="cp-e">Email</label><input id="cp-e" name="e" type="email" required></div>
+<div class="row2"><div class="f"><label for="cp-s">Scooty registration no.</label><input id="cp-s" name="s" required placeholder="e.g. LEA-8823"></div>
+<div class="f"><label for="cp-l">Licence number</label><input id="cp-l" name="l" required></div></div>
+<div class="f"><label for="cp-d">CNIC (front &amp; back) and selfie</label><input id="cp-d" name="d" type="file" multiple required></div>
+<div class="f"><label><input type="checkbox" required style="width:auto;min-height:0;margin-right:8px">I confirm I am a woman and agree to verification.</label></div>
+<button class="btn block" type="submit">Submit application</button></form></div>
+</div></div></div>
+</section>
+
+<section data-screen="/signup" data-title="Rider Sign-up">
+<div class="pagehead"><div class="wrap"><h1>Create your rider account</h1><p>Women-only. Submit your verification documents to start riding.</p></div></div>
+<div class="pad"><div class="wrap" style="max-width:720px"><div class="card">
+<form id="fSignup" novalidate>
+<div class="row2"><div class="f"><label for="su-n">Full name</label><input id="su-n" name="name" required autocomplete="name"></div>
+<div class="f"><label for="su-p">Mobile number</label><input id="su-p" name="phone" type="tel" required placeholder="03XX XXXXXXX"></div></div>
+<div class="row2"><div class="f"><label for="su-e">Email</label><input id="su-e" name="email" type="email" required></div>
+<div class="f"><label for="su-c">City</label><select id="su-c" name="city" required><option value="">Choose…</option><option>Hyderabad</option><option>Lahore</option><option>Karachi</option></select></div></div>
+<div class="f"><label for="su-pw">Password</label><input id="su-pw" name="pw" type="password" required minlength="6"></div>
+<h3 style="margin:8px 0 12px">Emergency contact</h3>
+<div class="row2"><div class="f"><label for="su-en">Contact name</label><input id="su-en" name="ecn" required></div>
+<div class="f"><label for="su-ep">Contact phone</label><input id="su-ep" name="ecp" type="tel" required></div></div>
+<h3 style="margin:8px 0 12px">Verification documents</h3>
+<div class="f"><label for="su-id">CNIC photo (front &amp; back)</label><input id="su-id" name="id" type="file" required></div>
+<div class="f"><label for="su-sf">Live selfie</label><input id="su-sf" name="sf" type="file" accept="image/*" required><p class="hint">Documents are visible only to verification staff.</p></div>
+<div class="f"><label><input type="checkbox" required style="width:auto;min-height:0;margin-right:8px">I confirm I am a woman and accept the <a href="#/legal">Terms &amp; Privacy</a>.</label></div>
+<button class="btn block" type="submit">Create account &amp; submit for verification</button>
+</form>
+<p style="margin-top:14px;text-align:center">Already registered? <a href="#/login">Log in</a></p></div></div></div>
+</section>
+
+<section data-screen="/login" data-title="Login">
+<div class="pagehead"><div class="wrap"><h1>Log in</h1><p>Riders and captains sign in here.</p></div></div>
+<div class="pad"><div class="wrap" style="max-width:480px"><div class="card">
+<form id="fLogin" novalidate>
+<div class="f"><label for="lg-r">I am a</label><select id="lg-r" name="role"><option value="rider">Rider</option><option value="captain">Captain</option></select></div>
+<div class="f"><label for="lg-e">Email</label><input id="lg-e" name="email" type="email" required autocomplete="email"></div>
+<div class="f"><label for="lg-p">Password</label><input id="lg-p" name="pw" type="password" required autocomplete="current-password"></div>
+<button class="btn block" type="submit">Log in</button></form>
+<p style="margin-top:14px;text-align:center">New here? <a href="#/signup">Create a rider account</a> or <a href="#/captains">apply as captain</a></p></div></div></div>
+</section>
+
+<section data-screen="/account" data-title="My Account">
+<div class="pagehead"><div class="wrap"><h1>My account</h1><p>Your profile, verification status and ride history.</p></div></div>
+<div class="pad"><div class="wrap" id="accBox"></div></div>
+</section>
+
+<section data-screen="/track" data-title="Live Ride">
+<div class="pagehead"><div class="wrap"><h1>Live ride</h1><p>Your active ride, captain details and safety tools.</p></div></div>
+<div class="pad"><div class="wrap" id="trackBox"></div></div>
+</section>
+
+<section data-screen="/about" data-title="About SakhiRide">
+<div class="pagehead"><div class="wrap"><h1>About SakhiRide</h1><p>Safe scooty rides by women, for women.</p></div></div>
+<div class="pad"><div class="wrap"><div class="twocol">
+<div><h2>Our mission</h2><p style="color:var(--mut);margin:10px 0">In Hyderabad, Lahore and Karachi, millions of women plan their day around how they will get there safely. SakhiRide exists so that getting there is never the hard part.</p><p style="color:var(--mut)">“Sakhi” means a trusted friend. Every ride on our platform is between verified women — riders and captains — with a fare you know before you go.</p></div>
+<img loading="lazy" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=70" alt="Group of young women laughing together"></div>
+<div class="grid g4" style="margin-top:44px">
+<div class="card"><h3>Safety</h3><p>Verification first, always.</p></div><div class="card"><h3>Trust</h3><p>Clear fares, honest ratings.</p></div><div class="card"><h3>Independence</h3><p>Move freely, on your terms.</p></div><div class="card"><h3>Community</h3><p>Women earning and riding together.</p></div></div>
+</div></div>
+</section>
+
+<section data-screen="/contact" data-title="Contact">
+<div class="pagehead"><div class="wrap"><h1>Contact us</h1><p>Questions about rides, verification or captain onboarding? Write to us.</p></div></div>
+<div class="pad"><div class="wrap"><div class="grid g2" style="align-items:start">
+<div class="card"><form id="fContact" novalidate>
+<div class="f"><label for="ct-n">Name</label><input id="ct-n" name="n" required autocomplete="name"></div>
+<div class="row2"><div class="f"><label for="ct-p">Phone</label><input id="ct-p" name="p" type="tel" required></div><div class="f"><label for="ct-e">Email</label><input id="ct-e" name="e" type="email" required></div></div>
+<div class="f"><label for="ct-m">Message</label><textarea id="ct-m" name="m" required></textarea></div>
+<button class="btn" type="submit">Send message</button></form></div>
+<div><div class="card"><h3>SakhiRide Head Office</h3>
+<p style="margin-top:8px">Office 14, 3rd Floor, Gulberg Business Centre<br>Main Boulevard, Gulberg III, Lahore 54660</p>
+<p style="margin-top:8px"><strong>Phone:</strong> 042 3555 0142<br><strong>Safety line:</strong> 0300 555 0199<br><strong>Email:</strong> hello@sakhiride.pk</p>
+<p style="margin-top:8px"><strong>Hours:</strong> Mon–Sat, 9:00 am – 6:00 pm</p><p class="hint">Sample contact details.</p></div>
+<iframe class="map" style="margin-top:20px" loading="lazy" title="Map of SakhiRide head office, Gulberg III, Lahore" src="https://maps.google.com/maps?q=Gulberg%20III%2C%20Lahore%2C%20Pakistan&output=embed"></iframe></div>
+</div></div></div>
+</section>
+
+<section data-screen="/faq" data-title="FAQ">
+<div class="pagehead"><div class="wrap"><h1>Frequently asked questions</h1><p>Safety, verification, fares, cities and captain onboarding.</p></div></div>
+<div class="pad"><div class="wrap" style="max-width:820px">
+<div class="acc"><button>Who can use SakhiRide?</button><div class="ans">Only verified women. Every rider and captain passes ID and selfie verification before taking a ride.</div></div>
+<div class="acc"><button>How is verification done?</button><div class="ans">You upload your CNIC and a live selfie. A member of our verification team reviews them, usually within 48 hours. Captains also submit a licence and scooty registration.</div></div>
+<div class="acc"><button>Can men ride or drive on SakhiRide?</button><div class="ans">No. SakhiRide is strictly women-only for both riders and captains.</div></div>
+<div class="acc"><button>How is the fare decided?</button><div class="ans">Fares are per ride, based on your city's rate and trip distance. You see the fare before you confirm. We do not offer passes, student plans or hourly hire.</div></div>
+<div class="acc"><button>Which cities are available?</button><div class="ans">Hyderabad, Lahore and Karachi — all launching together.</div></div>
+<div class="acc"><button>How do I become a captain?</button><div class="ans">Apply on the <a href="#/captains">Become a Captain</a> page with your CNIC, licence, scooty registration and a selfie.</div></div>
+<div class="acc"><button>What if I feel unsafe during a ride?</button><div class="ans">Tap the Emergency button on the Live Ride screen to alert our safety team and your emergency contact.</div></div>
+<div class="acc"><button>How do I report an issue?</button><div class="ans">Use the “Report a Concern” form on the <a href="#/safety">Safety</a> page. We aim to respond within 1 hour.</div></div>
+<p style="margin-top:24px"><a class="btn" href="#/contact">Still have questions? Contact us</a></p>
+</div></div>
+</section>
+
+<section data-screen="/legal" data-title="Terms & Privacy">
+<div class="pagehead"><div class="wrap"><h1>Terms &amp; Privacy</h1><p>Terms of use, privacy policy and our women-only policy statement.</p></div></div>
+<div class="pad"><div class="wrap" style="max-width:820px">
+<div class="card"><h2>Women-only policy</h2><p>SakhiRide is a service for women. Only verified women may register as riders or captains. Accounts found to be created with false identity information are suspended immediately.</p></div>
+<div class="card" style="margin-top:20px"><h2>Terms of use</h2><p>By using SakhiRide you agree to provide accurate information, to treat riders and captains respectfully, and to pay the per-ride fare shown before confirmation. Captains must hold a valid licence and a registered scooty. SakhiRide may suspend accounts following safety reports.</p></div>
+<div class="card" style="margin-top:20px"><h2>Privacy policy</h2><p>We collect your name, phone, email, city, emergency contact and verification documents solely to verify eligibility and deliver rides. ID documents and selfies are visible only to verification staff and are retained only as long as needed for safety and legal compliance. We do not sell your data.</p></div>
+<p class="hint" style="margin-top:16px">Sample legal text for demonstration; final wording to be reviewed by legal counsel.</p>
+</div></div>
+</section>
+
+</main>
+
+<div class="sos"><button class="btn danger" data-act="sos" aria-label="Emergency — alert safety team">🚨 Emergency</button></div>
+<div id="sosModal" class="hide" role="dialog" aria-modal="true" aria-label="Emergency" style="position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:300;display:grid;place-items:center;padding:20px">
+<div class="card" style="max-width:420px"><h2 style="color:var(--red)">Send emergency alert?</h2><p>We will notify the SakhiRide safety team and your emergency contact with your live location.</p><p style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap"><button class="btn danger" data-act="soscall">Send alert</button><button class="btn sec" data-act="sosclose">Cancel</button></p></div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<footer>
+<div class="wrap">
+<div class="fgrid">
+<div><h4>SakhiRide</h4><p style="font-size:.94rem">Safe scooty rides by women, for women in Hyderabad, Lahore and Karachi.</p></div>
+<div><h4>Explore</h4><a href="#/how-it-works">How It Works</a><a href="#/pricing">Pricing</a><a href="#/safety">Safety</a><a href="#/cities">Cities</a></div>
+<div><h4>Company</h4><a href="#/about">About</a><a href="#/captains">Become a Captain</a><a href="#/faq">FAQ</a><a href="#/legal">Terms &amp; Privacy</a></div>
+<div><h4>Head Office</h4><p style="font-size:.94rem">Office 14, Gulberg Business Centre, Gulberg III, Lahore<br>042 3555 0142<br>hello@sakhiride.pk</p><a href="#/contact">Contact us</a></div>
+</div>
+<div class="fine">© SakhiRide. Women-only service. Photos: Unsplash photographers via Unsplash.com.</div>
+</div>
+</footer>
+</body>
+</html>
