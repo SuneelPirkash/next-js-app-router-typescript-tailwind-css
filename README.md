@@ -1,21 +1,25 @@
-# RathiSoft Innovation Site
+# SakhiRide Women Scooty Rides
 
-A Next.js project (App Router, TypeScript) written from the plan in `docs/PLAN.md`.
+`index.html` is the website built from the plan. Open it in a browser: it needs no build step and no server. Its styles are in `assets/css/styles.css` and its behaviour in `assets/js/app.js`.
 
-## Run it
+## What this is
+
+A front-end preview written from the plan in `docs/PLAN.md`. Forms validate in the browser and send nothing. There is no back end, database, payment or hosting in this download, and nothing here has been deployed or tested beyond opening in a browser. Places marked "to be provided" need real content from the client.
+
+## Layout
 
 ```
-npm install
-npm run dev
+project/
+├── README.md
+├── index.html              the website (added when you press Build Website)
+├── assets/
+│   ├── css/
+│   │   └── styles.css      all styles of the built site
+│   └── js/
+│       └── app.js          screen routing and form behaviour
+└── docs/
+    ├── ORIGINAL_REQUEST.md
+    ├── PLAN.md             the full plan
+    ├── SCREEN_MAP.md       every screen: path, name, purpose
+    └── DATA_MODEL.md       data entities from the plan
 ```
-
-Then open http://localhost:3000.
-
-## What is and is not here
-
-- One route per screen of `docs/SCREEN_MAP.md`, under `app/`. Shared parts are in `components/`.
-- Screens NOT generated (the build reached its output limit): /services/[slug] (Service Detail).
-- Forms validate in the browser and send nothing. There are no API routes, database, authentication, payment or hosting in this project: those are not implemented.
-- Places marked "to be provided" need real content from the client.
-- Nothing here has been deployed. Run `npm run build` to check it compiles on your machine.
-- `preview/` holds the static HTML preview of the same site.
