@@ -1,247 +1,203 @@
-# Plan: RathiSoft Innovation Site
+# Plan: SakhiRide Women Scooty Rides
 
 ## Pre-Requirements Gathering Agent
+**Product Requirements Document (PRD)**
+- Product: SakhiRide, a women-only scooty ride-hailing web app. Tagline: "Safe Scooty Rides by Women, for Women". Brand name stays "SakhiRide" (client decision).
+- Audience: daily commuters, university students, working women.
+- Launch: Hyderabad, Lahore and Karachi together (client decision).
+- Pricing model: per-ride pricing only (client decision). Daily passes, student plans and hourly hire are not offered.
+- Safety model: strict women-only verification for both riders and captains; no male riders (client decision).
+- Contact: single head office (client decision); address and phone are Not provided by the client.
+- Core requirements: rider and captain sign-up with verification; ride request and booking; per-ride fare display; live ride view with emergency contact action; ratings; safety reporting; city pages; FAQ; contact form.
+- Open inputs needed: fare amounts per city; head office address and phone; verification method details (ID type, selfie check, who reviews); payment methods; supported languages (English only or also Urdu); legal entity name.
 
-**PRD**
-- Goal: an informational showcase site presenting RathiSoft Innovation's services, process, portfolio and contact routes to clients, partners and investors.
-- Audience (from proposal): clients seeking a development partner, partners, investors.
-- Language: English only; no RTL.
-- Brand: name RathiSoft (RathiSoft Innovation in the proposal). Logo and brand colours: Not provided by the client (need logo file and hex values).
-- Services: web development, AI integration and automation, app development, digital marketing, business development, cybersecurity, plus UI/UX and branding, video editing, enterprise, maintenance.
-- Pricing: client answered "Development" with no figures. Prices: Not provided by the client. The site will show "Request a quote" until prices are supplied.
-- Contact: info@rathisoft.online, WhatsApp +92 348 3510584, rathisoft.online, LinkedIn company page, Hyderabad, Sindh, Pakistan. Hours: 9 to 6; days of week and time zone: Not provided by the client.
-- Out of scope: online booking or ordering, accounts, payments, database, backend services, deployment, marketing campaigns.
+**Sitemap v1**
+- Public: Home, How It Works, Pricing, Safety, Cities, Become a Captain, About, Contact, FAQ, Terms & Privacy.
+- Account: Sign-up, Login, My Account, Book a Ride, Live Ride.
 
-**Sitemap v1:** Home; Services (plus per-service pages); AI Solutions; Industries; Process; Portfolio; About; Engagement; Partnerships; Contact; FAQ.
+**KPI Targets (Proposed targets, not measured)**
+- Rider sign-up to verified conversion: proposed 60%.
+- Verified rider to first booking within 14 days: proposed 40%.
+- Captain verification turnaround: proposed within 48 hours.
+- Safety report first response: proposed within 1 hour.
+- Average post-ride rating: proposed 4.5 or higher.
+- All proposals need client confirmation; no baseline data provided.
 
-**KPI Targets (Proposed target, no baseline provided):**
-- Contact-page visits from 15% of sessions
-- Enquiry submissions or WhatsApp clicks from 3% of sessions
-- Average engaged time above 60 seconds
-- Baselines: Not provided by the client
+**Risks & Assumptions Register**
+- Assumption: women-only enforcement relies on document and selfie verification; exact method is Not provided by the client.
+- Assumption: launching three cities at once requires captain supply in each; supply numbers Not provided by the client.
+- Risk: verification fraud (shared or borrowed identities).
+- Risk: captain shortage in one city delays matching.
+- Risk: regulatory requirements for ride-hailing in Pakistan are unconfirmed; client must confirm.
+- Risk: fare amounts undefined blocks pricing page content.
 
-**Risks & Assumptions**
-- Assumption: proposal figures (59+ projects, 5+ years, 17+ services, 4.8/5) are client-verified and publishable.
-- Assumption: portfolio names may be shown publicly; the proposal is marked Confidential and dated November 2026, so confirm publication rights.
-- Risk: the proposal says "Fully remote" while 9 to 6 hours need a time zone.
-- Risk: the 4.8/5 rating needs a source.
-- Open: form delivery route, logo and colours, pricing.
-
-**User Approval Gate decision:** Go with Changes. Proceed once logo and colours, hours detail and the enquiry delivery route are confirmed.
-
-## Competitor Analysis Agent
-
-**Comparison criteria:** service breadth; AI offering clarity; proof (named case studies, ratings); pricing transparency; engagement models; security offering; response-time promise; site speed and SEO; contact friction.
-
-**Research needed:** no competitor was named by the client. Provide 3 to 5 rival software houses, ideally Pakistan-based and in target markets (UK, USA, Australia, Europe, UAE). Fill the matrix after that.
-
-**Competitor Comparison Matrix:** rows are the criteria above; columns are RathiSoft plus competitors. RathiSoft column from the proposal: 17+ services, AI and cybersecurity practices, five engagement models, 24 to 48 hour replies, NDA on request. Competitor columns: Not provided by the client.
-
-**SWOT (from proposal only)**
-- Strengths: broad service mix, AI and security add-ons, named portfolio, flexible engagement models, NDA-ready.
-- Weaknesses: no published prices, no logo or colours supplied, 24 to 48 hour reply window, no testimonials quoted.
-- Opportunities: AI agents and RAG demand, international clients, white-label partnerships.
-- Threats: crowded outsourcing market (competitors to be researched), trust barriers for overseas buyers.
-
-**Differentiation Gap List (to validate against competitors):** pricing transparency, case studies with outcomes, security as an add-on, partnership programme, investor page.
-
-**5 "Where We Win" Recommendations**
-1. Lead with combined web, AI, marketing and security under one team.
-2. Show named portfolio items with the service each demonstrates.
-3. Publish all five engagement models with a "best for" line.
-4. Make the 24 to 48 hour reply promise and NDA availability prominent.
-5. Give partners a dedicated page (white-label, subcontracting, referrals).
-
-## Feasibility Assessment Agent
-
-**5-Axis Feasibility Report**
-- Technical: High. Static content site on Next.js, no backend.
-- Content: Medium. Proposal covers most copy; prices, hours detail and testimonials are missing.
-- Schedule: Proposed target, a few weeks for MVP; no deadline was provided.
-- Budget: Not provided by the client.
-- Operational: Medium. Someone must own content updates and the enquiry inbox.
-
-**Budget & Break-Even Estimate:** Not calculable. Required: build budget, hosting cost choice, value per won client, current enquiry rate. Break-even formula once supplied: build cost divided by (extra enquiries per month x close rate x profit per client).
-
-**Phased Scope Roadmap**
-- MVP: Home, Services, Contact, About, FAQ, SEO basics, analytics.
-- Phase 2: Portfolio, AI Solutions, Industries, Process, Engagement, Partnerships.
-- Phase 3: Per-service detail pages, case studies with outcomes, blog or insights (needs client approval).
-
-**Decision:** Go with Changes. Supply logo, colours, hours days and time zone, enquiry route, and pricing policy.
-
-## Risk Analysis Agent
-
-**Scored Risk Register (Likelihood x Impact, 1 to 5)**
-| ID | Risk | L | I | Score | Rating |
-|---|---|---|---|---|---|
-| R1 | Missing logo and colours delay design | 4 | 3 | 12 | Yellow |
-| R2 | No pricing, visitors cannot gauge cost | 4 | 3 | 12 | Yellow |
-| R3 | Confidential proposal content published without approval | 3 | 4 | 12 | Yellow |
-| R4 | Unverified stats (59+, 4.8/5) harm credibility | 3 | 4 | 12 | Yellow |
-| R5 | Enquiry form has no delivery route | 4 | 4 | 16 | Red |
-| R6 | Portfolio links break or lead to unrelated sites | 3 | 3 | 9 | Yellow |
-| R7 | Heavy imagery slows pages | 2 | 3 | 6 | Green |
-| R8 | Scope creep into booking, backend or deployment | 2 | 4 | 8 | Green |
-
-**Heat Map:** Red: R5. Yellow: R1, R2, R3, R4, R6. Green: R7, R8.
-
-**Mitigation & Contingency**
-- R5: use a mailto and WhatsApp link until a form service is chosen.
-- R1: use a neutral palette and swap tokens when brand assets arrive.
-- R2: "Request a quote" CTAs.
-- R3 and R4: written client sign-off on stats and portfolio names.
-- R6: verify each link before launch.
-- R7: image optimisation (see Performance).
-- R8: change-request rule for out-of-scope work.
-
-**Per-Agent Risk Ownership**
-- Pre-Requirements: R1, R2, R3
-- Copywriting: R4
-- Frontend: R5, R6
-- Performance: R7
-- QA: R6, R8
+**User Approval Gate decision**
+- Pending client approval of this PRD. Required before design starts: fare amounts, head office details, verification method, language scope, payment methods.
 
 ## UI / UX Design Agent
+**Design tokens (colours, typography, spacing)**
+- Colour direction (proposal): warm primary (rose or magenta family) for brand, deep neutral for text, soft off-white background, green for verified state, red for emergency. Exact hex values are an open decision pending the client's brand assets (none provided).
+- Typography: one humanist sans for UI and headings; an Urdu-capable script font if Urdu is approved. Font choice is an open decision.
+- Spacing scale: 4/8/12/16/24/32/48/64 px. Radius: 12 px cards, full-round buttons. Minimum tap target 44 px (mobile-first, as riders use phones).
 
-**Design tokens (Proposed, replace when brand assets arrive)**
-- Colours: primary #0B3D91, accent #00A6A6, ink #0F172A, surface #FFFFFF, muted #F1F5F9, border #E2E8F0.
-- Typography: system sans stack; headings 700, body 400; scale 14, 16, 18, 24, 32, 48 px.
-- Spacing: 4 px base; 8, 16, 24, 32, 48, 80 px section padding.
-- Radius 8 px; max content width 1200 px.
+**Page-by-page section layout**
+- Home: hero with women-only promise and Book CTA; three-step how-it-works; three city cards; safety highlights; per-ride pricing teaser; captain recruitment banner; footer with head office details.
+- Book: city selector, pickup/drop-off inputs, fare preview, confirm button; verification-required banner if not verified.
+- Pricing: single per-ride explainer with per-city fare table (amounts pending).
+- Safety: verification steps timeline, in-ride safety features, reporting path.
+- Live Ride: status strip, captain card (name, photo, scooty number), emergency button, share-trip action.
+- Captain page: eligibility checklist, documents needed, sign-up CTA.
+- Contact: form plus single head office block.
 
-**Page layouts**
-- Home: hero (headline, two CTAs), stats strip, six service cards, process steps, tech stack strip, CTA banner.
-- Services: intro, card grid, per-service anchors.
-- AI Solutions: six capability cards.
-- Industries: eight-tile grid.
-- Process: four numbered steps.
-- Portfolio: filterable grid by service.
-- About: snapshot table, two founder cards, strengths grid.
-- Engagement: five model cards.
-- Partnerships: six cards plus "what we ask of partners".
-- Contact: details column plus form.
-- FAQ: accordion.
+**Component style guide**
+- Buttons (primary, secondary, danger-emergency); verification badge (pending, verified, rejected); city card; fare card; captain card; stepper; form fields with inline validation; alert banners; rating stars; FAQ accordion.
 
-**Component style guide:** buttons (primary, secondary, text link); cards (border, hover lift); accordion; sticky header with mobile menu; footer with contact details; badge for "Retainer", "Turnkey".
-
-**RTL/bilingual variants:** Not applicable. English only; no RTL requested.
+**RTL/bilingual layout variants**
+- Language scope not provided. If Urdu is approved: mirrored layout (RTL) for all pages, mirrored stepper and navigation, Urdu-script font, numerals decision (Western or Urdu-Indic) pending client. If English only, this variant is not built.
 
 ## Copywriting Agent
-
-**Home**
-- Headline: Engineering scalable digital solutions and AI innovations.
-- Sub: We turn complex business requirements into high-performance web, app and marketing platforms.
-- Stats (from proposal): 59+ projects completed; 5+ years of experience; 17+ services; 4.8/5 average client rating.
-- Services intro: Web, AI, apps, marketing and business development from one remote team.
-
-**Services:** Web Development (MERN, Next.js, Shopify, WordPress, WooCommerce, APIs); AI Integration and Automation (LLM integrations, agent workflows, RAG, chatbots); App Development (iOS, Android, cross-platform); Digital Marketing (SEO, PPC, social, email); Business Development (Upwork account handling, B2B acquisition); Cybersecurity (audits, pen testing, monitoring). Each ends with "Request a quote".
-
-**Process:** Discovery and Planning; Design and Architecture; Agile Development, first sprint within days of sign-off; Launch and Growth.
-
-**About:** RathiSoft Innovation is a Hyderabad-based software house serving clients in Pakistan, the UK, USA, Australia, Europe and the Middle East. Founded by Eshwar Lal (Founder and CEO) and Suneel Pirkash (Co-Founder, CTO and Manager).
-
-**Contact:** Hours: 9 to 6 (days and time zone to be confirmed). Email info@rathisoft.online. WhatsApp +92 348 3510584. Hyderabad, Sindh, Pakistan. Replies within 24 to 48 hours.
+**Full page copy per section (all languages)**
+- Language list: English confirmed by the prompt; Urdu Not provided by the client (needs decision).
+- Home headline (draft): "Safe Scooty Rides by Women, for Women."
+- Subline (draft): "Verified women riders and verified women captains across Hyderabad, Lahore and Karachi."
+- How it works (draft): 1) Sign up and verify. 2) Request a scooty ride. 3) Meet your verified captain. 4) Ride and rate.
+- Pricing (draft): "Simple per-ride fares. You see the fare before you confirm." Amounts to be inserted once provided.
+- Safety (draft): "Every rider and every captain is verified as a woman before taking a single ride."
+- Captains (draft): "Earn on your own scooty, riding women who trust you."
+- Contact (draft): head office address and phone placeholders marked Not provided by the client.
 
 **FAQ and microcopy**
-- How fast do you reply? Within 24 to 48 hours by WhatsApp, email or your preferred channel.
-- Do you sign NDAs? Yes, on request; project details and source code stay private.
-- How do you charge? Fixed-price, dedicated team, hourly, monthly support or consulting.
-- Can you add security to my project? Yes, from SSL and firewalls to penetration testing.
-- Form labels: Name, Email, What do you need?, Send enquiry. Success: "Thanks, we will reply within 24 to 48 hours."
+- FAQs to write: Who can use SakhiRide? How is verification done? Can men ride? How is the fare decided? Which cities are available? How do I become a captain? What if I feel unsafe? How do I report an issue?
+- Microcopy: verification pending/approved/rejected messages, empty ride history, fare preview note, emergency button confirmation.
 
-**CTAs:** Request a quote; Start a conversation; Chat on WhatsApp; View our work; Become a partner.
+**Calls to action**
+- "Book a Ride", "Verify Your Account", "Become a Captain", "See Fares", "Report a Concern".
 
-**Trust block:** 59+ projects, 4.8/5 average rating, NDA-ready, remote delivery across multiple regions (all from the proposal; pending client verification).
+**Trust and credentials block**
+- Women-only policy statement; verification steps summary; head office listing; registration or licence details Not provided by the client (do not invent credentials).
+
+## Marketing Agent
+**Brand Positioning Brief**
+- Positioning: the safe, women-only way to travel by scooty in Pakistan's three launch cities. Pillars: safety, trust, independence, community. Audience segments: working women, university students, daily commuters.
+
+**Paid Ad Funnel Map (per channel)**
+- Channels to evaluate (client has not named any): search, social video, and campus outreach. Funnel: awareness (safety story), consideration (verification explainer), conversion (first ride sign-up), retention (repeat rides). Channel budgets Not provided by the client.
+
+**Email/SMS/WhatsApp Automation Sequences**
+- Rider: welcome, verification reminder, verification approved, first-ride nudge, post-ride rating request.
+- Captain: application received, documents needed, approved, first-ride tips.
+- Channel availability and consent rules to confirm with client.
+
+**Review & Referral System Plan**
+- Post-ride rating prompt; referral by invite code between verified riders; captain referral. Reward values Not provided by the client.
+
+**CAC Budget & ROAS Benchmarks**
+- No budget, CAC or ROAS data provided. Required: monthly marketing budget, target CAC, average fare. Benchmarks are not stated because none were supplied.
 
 ## SEO & Growth Agent
+**Keyword-to-page map (all locales)**
+- Research required; no keyword data provided. Themes to research: women-only ride service, women scooty rides, safe rides for women, ride service by city (Hyderabad, Lahore, Karachi), become a woman captain.
+- Mapping: Home (brand + women-only rides), city pages (city + women rides), Safety (verification and safety), Captains (driver recruitment), FAQ (long-tail questions).
 
-**Keyword-to-page map (English; volumes not provided):**
-- Home: software house Hyderabad, custom software development
-- /services: web and app development services
-- /ai-solutions: AI integration services, LLM integration
-- /services/web-development: Next.js development, Shopify development
-- /services/digital-marketing: technical SEO services, PPC management
-- /services/cybersecurity: penetration testing services
-- /partnerships: white-label development partner
-- Research needed: validated keywords and volumes.
+**Per-page title + meta description plan**
+- Pattern: "[Page topic] | SakhiRide" with a one-sentence benefit description naming the city where relevant. Final text after keyword research.
 
-**Title + meta plan (Proposed)**
-- Home: "RathiSoft Innovation | Web, App and AI Development" / "Hyderabad-based software house building web, mobile, AI and marketing solutions for clients worldwide."
-- Services, AI Solutions, Portfolio, About, Contact: pattern "[Page] | RathiSoft Innovation" with a 150 to 160 character description from page copy.
+**JSON-LD schema specification**
+- Organization (head office details pending), WebSite, FAQPage for the FAQ, BreadcrumbList. LocalBusiness only if the client confirms a physical head office address.
 
-**JSON-LD:** Organization (name, URL rathisoft.online, email, telephone, address, founders, sameAs LinkedIn); WebSite; BreadcrumbList on inner pages; FAQPage on /faq; Service on service pages. No Review or AggregateRating markup until the 4.8/5 source is verified.
+**hreflang + sitemap.xml structure**
+- English default; Urdu alternates only if approved. sitemap.xml lists public pages only; account, booking and live-ride pages excluded from indexing.
 
-**hreflang + sitemap.xml:** hreflang not needed (single English locale; use lang="en"). sitemap.xml lists all routes via app/sitemap.ts; robots.ts references it.
-
-**GA4 + GTM events (Google Analytics is named in the proposal; GTM is an open decision):** cta_click, whatsapp_click, email_click, phone_click, form_submit, portfolio_link_click, faq_expand, scroll_75. Mark form_submit and whatsapp_click as conversions.
+**GA4 + GTM event tracking plan**
+- Events: signup_start, signup_complete, verification_submitted, verification_approved, ride_requested, ride_completed, captain_application_start, captain_application_submit, contact_submit, emergency_button_tap. Consent handling to confirm with client.
 
 ## Performance Agent
+**Core Web Vitals target sheet (per page)**
+- Proposed targets: LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less on Home, Cities, Safety and Captains pages, measured on mobile. Booking and Live Ride pages prioritise interaction responsiveness. Nothing has been measured.
 
-**Core Web Vitals target sheet (Proposed target, all pages):** LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less on mobile. Home and Portfolio are the heaviest pages; watch hero and grid images.
+**Media optimisation pipeline spec**
+- Responsive images with modern formats, explicit dimensions, lazy loading below the fold, compressed hero imagery, optimised photos per city.
 
-**Media pipeline:** use next/image with AVIF/WebP, explicit width and height, lazy-load below the fold, priority only on the hero, cap source images at 1600 px wide.
+**CDN caching and cache-invalidation plan**
+- Long-cache static assets with versioned filenames; short-cache or no-cache for account, booking and live-ride content; invalidate public pages when fares or copy change. CDN provider is an open decision.
 
-**CDN caching:** static pages generated at build and cached at the edge; hashed assets cached long-term; HTML revalidated on redeploy. The host is an open decision, and deployment is out of scope.
-
-**Load resilience:** a static site needs no application scaling; rely on edge caching. No database, so no scaling plan beyond the CDN. Auto-scaling: Not applicable to this build.
+**Load-resilience and auto-scaling plan**
+- Expect peak demand at commute hours. Requirements: horizontal scaling for the booking path, graceful degradation if map or location services slow down, rate limits on sign-up and booking. Hosting choice is an open decision.
 
 ## Frontend Developer Agent
+**Page and component structure**
+- Pages: Home, How It Works, Book, Pricing, Safety, Cities, Captains, Sign-up, Login, Account, Live Ride, About, Contact, FAQ, Legal.
+- Shared components: header with city selector, footer with head office block, verification badge, fare card, captain card, stepper, form fields, alert banner, FAQ accordion, emergency button.
 
-**Structure:** see folder tree. Content lives in /content typed files; pages compose shared components.
+**Frontend source for the chosen stack**
+- Not specified in the prompt. Stack choice is an open decision (framework, styling approach, map service, payment gateway).
 
-**Starter source (excerpt)**
-```tsx
-// content/site.ts
-export const site = {
-  name: "RathiSoft Innovation",
-  email: "info@rathisoft.online",
-  whatsapp: "+92 348 3510584",
-  address: "Hyderabad, Sindh, Pakistan",
-  hours: "9 to 6",
-};
-```
-```tsx
-// app/page.tsx
-import Hero from "@/components/Hero";
-import StatsStrip from "@/components/StatsStrip";
-import ServiceCard from "@/components/ServiceCard";
-import { services } from "@/content/services";
+**i18n/RTL implementation**
+- If Urdu is approved: translation files per locale, direction attribute switching, logical CSS properties for mirroring, Urdu-capable font loading. Otherwise English only.
 
-export default function Home() {
-  return (
-    <>
-      <Hero />
-      <StatsStrip />
-      <section className="mx-auto max-w-6xl px-4 py-20 grid gap-6 md:grid-cols-3">
-        {services.map((s) => <ServiceCard key={s.slug} {...s} />)}
-      </section>
-    </>
-  );
-}
-```
-
-**i18n/RTL:** not required. Set `<html lang="en">`; no locale routing.
-
-**Interactive widgets:** FAQ accordion, mobile nav toggle, portfolio filter by service, sticky WhatsApp button. Enquiry form uses a mailto fallback until the delivery route is chosen.
+**Interactive widget implementations**
+- Ride request form with city selection and fare preview; verification upload flow with status tracking; live ride status with emergency action; rating widget; FAQ accordion; contact form. Map and location behaviour depends on the unchosen map service.
 
 ## QA & Consistency Verifier
-
-Nothing has been built or tested yet. All items below are the planned checks.
-
 **Requirements coverage matrix**
-- Brand name: planned, Home and Footer
-- Services: planned, /services
-- Contact and hours: planned, /contact and Footer
-- English only: planned, lang="en"
-- Informational only: planned, no booking or ordering UI
-- Pricing: open (not provided)
-- Logo and colours: open (not provided)
+- To verify against the PRD: women-only verification (riders and captains), three cities at launch, per-ride pricing only, single head office, brand name SakhiRide, ride request flow, emergency action, ratings, safety reporting. Status: nothing built or tested yet.
 
-**Cross-agent conflict report:** none so far, but two open points: the client answer lists "Development" as the only service while the proposal lists many (resolution: show the full proposal list, confirm with client); the proposal contact page is also the source for all contact details.
+**Cross-agent conflict report**
+- Checks to run: no pass, student plan or hourly hire appears anywhere (client chose per-ride only); no male rider path exists; all three cities appear consistently; head office shown as single location; no invented fares or credentials.
 
-**End-to-end flow tests (to run after build):** Home to Services to Contact; WhatsApp link opens chat; mailto opens email; FAQ expands; all nav links resolve. Status: not yet run.
+**End-to-end flow test results**
+- Not run; nothing has been built. Planned flows: sign-up to verification to first booking; captain application to approval; ride request to completion to rating; safety report submission.
 
-**Responsiveness and accessibility checklist:** 360, 768, 1280 px layouts; keyboard navigation; visible focus; colour contrast 4.5:1; alt text on images; heading order; accordion ARIA states. Status: not yet run.
+**Responsiveness & accessibility checklist**
+- Mobile-first layouts, 44 px tap targets, colour contrast, keyboard navigation, form labels and error messages, screen-reader labels on the emergency button, RTL layout if Urdu is approved.
 
-**Launch decision:** Reject for now (nothing built). Re-evaluate after build, with defects tracked against R5 (form route), R3 and R4 (content approval).
+**Launch Approve / Reject decision with defect list**
+- Pending. Cannot approve until the build exists and the open inputs (fares, head office details, verification method) are supplied.
+
+## Competitor Analysis Agent
+**Competitor Comparison Matrix**
+- No competitors named by the client. Research needed: existing ride-hailing and scooty ride services in Hyderabad, Lahore and Karachi, plus any women-focused services. Criteria: women-only policy, verification strictness, vehicle type, fare model, city coverage, safety features, app/web access, ratings and reviews, emergency features.
+
+**SWOT Analysis**
+- Strengths (from the brief): women-only model, strict verification, per-ride simplicity, three-city launch. Weaknesses to assess: new brand, captain supply, three-city operational load. Opportunities and Threats require market research; no data provided.
+
+**Differentiation Gap List**
+- Gaps to test in research: women-only guarantee, verification depth, scooty-specific service, transparent per-ride fares, in-ride safety tools.
+
+**5 'Where We Win' Recommendations**
+- Proposed hypotheses pending research: 1) lead with verified women-only promise; 2) show fare before confirmation; 3) make verification status visible to both parties; 4) one-tap emergency action; 5) city-specific captain community stories.
+
+## Feasibility Assessment Agent
+**5-Axis Feasibility Report**
+- Technical: feasible for a web app; location, verification and payments are open decisions. Operational: three simultaneous cities need captain onboarding and verification staff in each. Financial: no budget provided. Legal/regulatory: ride-hailing and women-only service requirements in Pakistan to be confirmed by the client. Market: no demand data provided.
+
+**Budget & Break-Even Estimate**
+- Not provided by the client. Needed: build budget, monthly operating cost, per-ride fare, platform commission or take rate, expected rides per captain, verification cost per user.
+
+**Phased Scope Roadmap (MVP / Phase 2 / Phase 3)**
+- MVP: marketing site, rider and captain sign-up with verification, per-ride booking, live ride with emergency action, ratings, safety reporting, contact. Phase 2: referral programme, notifications, richer safety tools. Phase 3: further cities and features, subject to client decision. Passes, student plans and hourly hire are not planned.
+
+**Go / Go with Changes / No-Go Decision**
+- Provisional: Go with Changes, conditional on the client supplying fares, head office details, verification method, regulatory confirmation and captain supply plan for all three cities.
+
+## Risk Analysis Agent
+**Scored Risk Register Table**
+| Risk | Likelihood | Impact | Score |
+|---|---|---|---|
+| Verification fraud or identity misuse | Medium | High | High |
+| Captain shortage in one or more cities | High | High | High |
+| Regulatory non-compliance for ride-hailing | Medium | High | High |
+| Safety incident during a ride | Low | Very high | High |
+| Fares undefined delaying launch content | High | Medium | Medium |
+| Data protection of ID documents and selfies | Medium | High | High |
+| Three-city simultaneous launch overload | Medium | Medium | Medium |
+All scores are proposed qualitative assessments, not measured.
+
+**Red / Yellow / Green Heat Map**
+- Red: verification fraud, captain supply, regulatory compliance, safety incident, document data protection. Yellow: fare definition, three-city launch load. Green: brand naming (settled), single head office (settled).
+
+**Mitigation & Contingency Plan**
+- Verification: multi-step checks, manual review, re-verification on report. Supply: pre-launch captain recruitment per city, with a fallback to stagger go-live if a city falls short (client decision). Regulation: legal review before launch. Safety: emergency action, incident escalation path, captain suspension rules. Data: restricted access to verification documents, retention policy.
+
+**Per-Agent Risk Ownership Checklist**
+- Pre-Requirements: confirm open inputs. UI/UX: verified-state clarity and emergency prominence. Copywriting: no unverified claims or credentials. Marketing: honest safety messaging. SEO: no misleading claims. Performance: booking path resilience at peak. Frontend: secure upload handling and access control. QA: verify women-only enforcement and per-ride-only pricing. Competitor: validate market claims. Feasibility: budget and regulatory confirmation. Risk: maintain register through launch.
